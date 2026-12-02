@@ -28,6 +28,17 @@ button {
     justify-content: space-between;
 }
 
+img {
+    max-width: 30%;
+    box-shadow: .25vh .25vh .125vh #414141;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+    box-shadow: .75vh .75vh .5vh #636363;
+    transform: scale(1.05);
+}
+
 @media (max-width: 768px) {
   #image-section {
     flex-direction: column;
@@ -45,15 +56,4 @@ model-viewer {
     height: 50vh;
     display: block;
     margin: 0 auto;
-}
-
-img {
-    max-width: 30%;
-    box-shadow: .25vh .25vh .125vh #414141;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-img:hover {
-    box-shadow: .75vh .75vh .5vh #636363;
-    transform: scale(1.05);
 }
